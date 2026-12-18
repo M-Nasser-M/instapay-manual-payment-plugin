@@ -1,74 +1,74 @@
 {
-  "name": "@m-nasser-m/medusa-payment-instapay-manual",
-  "version": "0.0.8",
-  "description": "A manual payment provider for Medusa that processes Instapay Cash payments requiring manual verification before order completion",
-  "author": "Mohamed Nasser",
-  "license": "MIT",
-  "repository": {
-    "url": "https://github.com/M-Nasser-M/instapay-manual-payment-plugin"
-  },
-  "files": [
-    ".medusa/server"
-  ],
-  "exports": {
-    "./package.json": "./package.json",
-    "./providers/*": "./.medusa/server/src/providers/*/index.js",
-    "./admin": {
-      "import": "./.medusa/server/src/admin/index.mjs",
-      "require": "./.medusa/server/src/admin/index.js",
-      "default": "./.medusa/server/src/admin/index.js"
+    "name": "@m-nasser-m/medusa-payment-instapay-manual",
+    "version": "0.1.0",
+    "description": "A manual payment provider for Medusa that processes Instapay Cash payments requiring manual verification before order completion",
+    "author": "Mohamed Nasser",
+    "license": "MIT",
+    "repository": {
+        "url": "https://github.com/M-Nasser-M/instapay-manual-payment-plugin"
     },
-    "./*": "./.medusa/server/src/*.js"
-  },
-  "keywords": [
-    "medusa",
-    "medusa-v2",
-    "medusa-plugin",
-    "medusa-plugin-integration",
-    "medusa-plugin-payment",
-    "medusa-payment",
-    "medusa-payment-instapay-manual",
-    "payment",
-    "plugin"
-  ],
-  "scripts": {
-    "build": "medusa plugin:build",
-    "dev": "yarn predev && medusa plugin:develop",
-    "predev": "medusa plugin:publish",
-    "prepublishOnly": "medusa plugin:build",
-    "bunpublish": "bun publish"
-  },
-  "devDependencies": {
-    "@medusajs/admin-sdk": "^2.24.3",
-    "@medusajs/cli": "^2.24.3",
-    "@medusajs/framework": "^2.24.3",
-    "@medusajs/icons": "^2.24.3",
-    "@medusajs/medusa": "^2.24.3",
-    "@medusajs/test-utils": "^2.24.3",
-    "@medusajs/ui": "^4.3.6",
-    "@swc/core": "^1.7.28",
-    "@types/node": "^22.0.0",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
-    "ts-node": "^10.9.2",
-    "typescript": "^5.8.2"
-  },
-  "peerDependencies": {
-    "@medusajs/admin-sdk": "^2.24.3",
-    "@medusajs/cli": "^2.24.3",
-    "@medusajs/framework": "^2.24.3",
-    "@medusajs/icons": "^2.24.3",
-    "@medusajs/medusa": "^2.24.3",
-    "@medusajs/test-utils": "^2.24.3",
-    "@medusajs/ui": "^4.3.6",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1"
-  },
-  "engines": {
-    "node": ">=22.22.0"
-  },
-  "trustedDependencies": [
-    "@medusajs/telemetry",
-    "@swc/core"
-  ]
+    "files": [
+        ".medusa/server"
+    ],
+    "exports": {
+        "./package.json": "./package.json",
+        "./providers/*": "./.medusa/server/src/providers/*/index.js",
+        "./admin": {
+            "import": "./.medusa/server/src/admin/index.mjs",
+            "require": "./.medusa/server/src/admin/index.js",
+            "default": "./.medusa/server/src/admin/index.js"
+        },
+        "./*": "./.medusa/server/src/*.js"
+    },
+    "keywords": [
+        "medusa",
+        "medusa-v2",
+        "medusa-plugin",
+        "medusa-plugin-integration",
+        "medusa-plugin-payment",
+        "medusa-payment",
+        "medusa-payment-instapay-manual",
+        "payment",
+        "plugin"
+    ],
+    "scripts": {
+        "build": "medusa plugin:build",
+        "dev": "yarn predev && medusa plugin:develop",
+        "predev": "medusa plugin:publish",
+        "prepublishOnly": "medusa plugin:build",
+        "bunpublish": "bun publish"
+    },
+    "devDependencies": {
+        "@medusajs/admin-sdk": "^2.24.3",
+        "@medusajs/cli": "^2.24.3",
+        "@medusajs/framework": "^2.24.3",
+        "@medusajs/icons": "^2.24.3",
+        "@medusajs/medusa": "^2.24.3",
+        "@medusajs/test-utils": "^2.24.3",
+        "@medusajs/ui": "^4.3.6",
+        "@swc/core": "^1.7.28",
+        "@types/node": "^22.0.0",
+        "@types/react": "^19.3.0",
+        "@types/react-dom": "^19.3.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.8.2"
+    },
+    "peerDependencies": {
+        "@medusajs/admin-sdk": "^2.24.3",
+        "@medusajs/cli": "^2.24.3",
+        "@medusajs/framework": "^2.24.3",
+        "@medusajs/icons": "^2.24.3",
+        "@medusajs/medusa": "^2.24.3",
+        "@medusajs/test-utils": "^2.24.3",
+        "@medusajs/ui": "^4.3.6",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1"
+    },
+    "engines": {
+        "node": ">=22.22.0"
+    },
+    "trustedDependencies": [
+        "@medusajs/telemetry",
+        "@swc/core"
+    ]
 }
