@@ -26,7 +26,7 @@
 
 ## Compatibility
 
-This plugin is compatible with Medusa v2.15.2 and above, and requires Node.js 22 or higher.
+This plugin is compatible with Medusa v2.24.3 and above, and requires Node.js 22.22.0 or higher.
 
 ## Overview
 
